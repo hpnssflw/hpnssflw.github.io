@@ -10,7 +10,7 @@
     },
     "web-products": {
       "date_guard": {
-        "outside_window": 131
+        "outside_window": 130
       }
     }
   },
@@ -33,22 +33,22 @@
   ],
   "funnel": {
     "ai-engineering": {
-      "collected": 123,
-      "in_window": 123,
+      "collected": 124,
+      "in_window": 124,
       "kept": 0,
-      "new": 123
+      "new": 124
     },
     "tooling": {
-      "collected": 122,
-      "in_window": 122,
+      "collected": 118,
+      "in_window": 118,
       "kept": 0,
-      "new": 121
+      "new": 117
     },
     "web-products": {
-      "collected": 185,
-      "in_window": 54,
+      "collected": 188,
+      "in_window": 58,
       "kept": 0,
-      "new": 54
+      "new": 58
     }
   },
   "last_sent_at": "2026-10-14T05:57:17.734583+00:00",
@@ -56,115 +56,111 @@
   "recent_events": [
     {
       "reason": "outside_window",
-      "title": "Stripe survey: Four trends reshaping how SaaS platforms compete in the AI era",
-      "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198686+00:00",
-      "verdict": "drop"
-    },
-    {
-      "reason": "outside_window",
-      "title": "Trends from Money20/20 2026: The rise of \u201chidden\u201d financial services",
-      "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198680+00:00",
-      "verdict": "drop"
-    },
-    {
-      "reason": "outside_window",
       "title": "How the fastest-growing enterprises on Stripe scale globally",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198672+00:00",
+      "ts": "2026-12-10T19:15:50.820875+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198666+00:00",
+      "ts": "2026-12-10T19:15:50.820863+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Analyze your Stripe data directly with your agent",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198660+00:00",
+      "ts": "2026-12-10T19:15:50.820853+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Give your agents controlled access to analyze your data and move funds",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198655+00:00",
+      "ts": "2026-12-10T19:15:50.820842+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198649+00:00",
+      "ts": "2026-12-10T19:15:50.820831+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What it\u2019s like to walk across Massachusetts",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198643+00:00",
+      "ts": "2026-12-10T19:15:50.820820+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "In pursuit of democracy",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198637+00:00",
+      "ts": "2026-12-10T19:15:50.820809+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Common Threads",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198632+00:00",
+      "ts": "2026-12-10T19:15:50.820799+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Sizing Chaos",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198626+00:00",
+      "ts": "2026-12-10T19:15:50.820789+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Happy Map",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198621+00:00",
+      "ts": "2026-12-10T19:15:50.820778+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A Journey Through Infertility",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198615+00:00",
+      "ts": "2026-12-10T19:15:50.820767+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Comparisons as Predictable as the Sunrise",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198610+00:00",
+      "ts": "2026-12-10T19:15:50.820756+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Growing Up with K-Pop",
       "topic": "web-products",
-      "ts": "2026-12-10T02:28:12.198602+00:00",
+      "ts": "2026-12-10T19:15:50.820742+00:00",
+      "verdict": "drop"
+    },
+    {
+      "reason": "outside_window",
+      "title": "A Love Story",
+      "topic": "web-products",
+      "ts": "2026-12-10T19:15:50.820732+00:00",
+      "verdict": "drop"
+    },
+    {
+      "reason": "outside_window",
+      "title": "A History of Menus is a Menu of History",
+      "topic": "web-products",
+      "ts": "2026-12-10T19:15:50.820721+00:00",
       "verdict": "drop"
     }
   ],
   "run_history": [
-    {
-      "kept": 0,
-      "ts": "2026-11-27T23:54:43.740222+00:00"
-    },
     {
       "kept": 0,
       "ts": "2026-11-28T06:27:08.834234+00:00"
@@ -256,28 +252,32 @@
     {
       "kept": 0,
       "ts": "2026-12-10T02:27:38.517638+00:00"
+    },
+    {
+      "kept": 0,
+      "ts": "2026-12-10T19:15:12.072467+00:00"
     }
   ],
-  "streak": 443,
+  "streak": 444,
   "topics": [
     {
-      "collected": 123,
+      "collected": 124,
       "kept": 0,
       "name": "AI Engineering",
       "slug": "ai-engineering"
     },
     {
-      "collected": 122,
+      "collected": 118,
       "kept": 0,
       "name": "Tooling",
       "slug": "tooling"
     },
     {
-      "collected": 185,
+      "collected": 188,
       "kept": 0,
       "name": "Web Products",
       "slug": "web-products"
     }
   ],
-  "updated_at": "2026-12-10T02:27:38.517638+00:00"
+  "updated_at": "2026-12-10T19:15:12.072467+00:00"
 }
