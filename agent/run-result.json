@@ -340,8 +340,8 @@
     "items": []
   },
   "run": {
-    "at": "2026-12-10T19:15:12.072467+00:00",
-    "id": "2026-12-10T1915Z",
+    "at": "2026-12-11T09:59:04.793193+00:00",
+    "id": "2026-12-11T0959Z",
     "mode": "real",
     "offline": false
   },
@@ -352,8 +352,8 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 124,
-          "out": 124
+          "in": 125,
+          "out": 125
         },
         "tooling": {
           "drops": {},
@@ -362,8 +362,8 @@
         },
         "web-products": {
           "drops": {},
-          "in": 188,
-          "out": 188
+          "in": 186,
+          "out": 186
         }
       },
       "stage": "collect"
@@ -373,8 +373,8 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 124,
-          "out": 124
+          "in": 125,
+          "out": 125
         },
         "tooling": {
           "drops": {},
@@ -383,10 +383,10 @@
         },
         "web-products": {
           "drops": {
-            "outside_window": 130
+            "outside_window": 131
           },
-          "in": 188,
-          "out": 58
+          "in": 186,
+          "out": 55
         }
       },
       "stage": "window"
@@ -395,8 +395,10 @@
       "group": "filter",
       "scopes": {
         "ai-engineering": {
-          "drops": {},
-          "in": 124,
+          "drops": {
+            "seen": 1
+          },
+          "in": 125,
           "out": 124
         },
         "tooling": {
@@ -408,8 +410,8 @@
         },
         "web-products": {
           "drops": {},
-          "in": 58,
-          "out": 58
+          "in": 55,
+          "out": 55
         }
       },
       "stage": "dedupe"
@@ -429,8 +431,8 @@
         },
         "web-products": {
           "drops": {},
-          "in": 58,
-          "out": 58
+          "in": 55,
+          "out": 55
         }
       },
       "stage": "cache"
@@ -450,8 +452,8 @@
         },
         "web-products": {
           "drops": {},
-          "in": 58,
-          "out": 58
+          "in": 55,
+          "out": 55
         }
       },
       "stage": "enrich"
