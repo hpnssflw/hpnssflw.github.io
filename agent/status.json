@@ -14,7 +14,7 @@
     },
     "web-products": {
       "date_guard": {
-        "outside_window": 131
+        "outside_window": 132
       }
     }
   },
@@ -37,19 +37,19 @@
   ],
   "funnel": {
     "ai-engineering": {
-      "collected": 125,
-      "in_window": 125,
+      "collected": 126,
+      "in_window": 126,
       "kept": 0,
-      "new": 124
+      "new": 125
     },
     "tooling": {
-      "collected": 118,
-      "in_window": 118,
+      "collected": 119,
+      "in_window": 119,
       "kept": 0,
-      "new": 117
+      "new": 118
     },
     "web-products": {
-      "collected": 186,
+      "collected": 187,
       "in_window": 55,
       "kept": 0,
       "new": 55
@@ -62,113 +62,109 @@
       "reason": "outside_window",
       "title": "How the fastest-growing enterprises on Stripe scale globally",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282634+00:00",
+      "ts": "2026-12-12T05:11:25.057088+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Stripe on Stripe: What we learned moving $1B in vendor payments to Global Payouts",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282622+00:00",
+      "ts": "2026-12-12T05:11:25.057079+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Analyze your Stripe data directly with your agent",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282607+00:00",
+      "ts": "2026-12-12T05:11:25.057071+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Give your agents controlled access to analyze your data and move funds",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282596+00:00",
+      "ts": "2026-12-12T05:11:25.057063+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282585+00:00",
+      "ts": "2026-12-12T05:11:25.057054+00:00",
+      "verdict": "drop"
+    },
+    {
+      "reason": "outside_window",
+      "title": "Launch global cards faster with Stripe\u2019s managed stablecoin card program",
+      "topic": "web-products",
+      "ts": "2026-12-12T05:11:25.057046+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What it\u2019s like to walk across Massachusetts",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282575+00:00",
+      "ts": "2026-12-12T05:11:25.057038+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "In pursuit of democracy",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282564+00:00",
+      "ts": "2026-12-12T05:11:25.057027+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Common Threads",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282554+00:00",
+      "ts": "2026-12-12T05:11:25.057019+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Sizing Chaos",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282544+00:00",
+      "ts": "2026-12-12T05:11:25.057011+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Happy Map",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282533+00:00",
+      "ts": "2026-12-12T05:11:25.057004+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A Journey Through Infertility",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282523+00:00",
+      "ts": "2026-12-12T05:11:25.056996+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Comparisons as Predictable as the Sunrise",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282512+00:00",
+      "ts": "2026-12-12T05:11:25.056988+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Growing Up with K-Pop",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282502+00:00",
+      "ts": "2026-12-12T05:11:25.056980+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A Love Story",
       "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282491+00:00",
-      "verdict": "drop"
-    },
-    {
-      "reason": "outside_window",
-      "title": "A History of Menus is a Menu of History",
-      "topic": "web-products",
-      "ts": "2026-12-11T09:59:35.282480+00:00",
+      "ts": "2026-12-12T05:11:25.056972+00:00",
       "verdict": "drop"
     }
   ],
   "run_history": [
-    {
-      "kept": 0,
-      "ts": "2026-11-28T16:38:35.493411+00:00"
-    },
     {
       "kept": 0,
       "ts": "2026-11-29T01:02:22.831516+00:00"
@@ -260,28 +256,32 @@
     {
       "kept": 0,
       "ts": "2026-12-11T09:59:04.793193+00:00"
+    },
+    {
+      "kept": 0,
+      "ts": "2026-12-12T05:10:56.925664+00:00"
     }
   ],
-  "streak": 445,
+  "streak": 446,
   "topics": [
     {
-      "collected": 125,
+      "collected": 126,
       "kept": 0,
       "name": "AI Engineering",
       "slug": "ai-engineering"
     },
     {
-      "collected": 118,
+      "collected": 119,
       "kept": 0,
       "name": "Tooling",
       "slug": "tooling"
     },
     {
-      "collected": 186,
+      "collected": 187,
       "kept": 0,
       "name": "Web Products",
       "slug": "web-products"
     }
   ],
-  "updated_at": "2026-12-11T09:59:04.793193+00:00"
+  "updated_at": "2026-12-12T05:10:56.925664+00:00"
 }
