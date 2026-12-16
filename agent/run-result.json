@@ -340,8 +340,8 @@
     "items": []
   },
   "run": {
-    "at": "2026-12-16T09:06:55.082115+00:00",
-    "id": "2026-12-16T0906Z",
+    "at": "2026-12-16T20:48:40.292473+00:00",
+    "id": "2026-12-16T2048Z",
     "mode": "real",
     "offline": false
   },
@@ -352,13 +352,13 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 122,
-          "out": 122
+          "in": 130,
+          "out": 130
         },
         "tooling": {
           "drops": {},
-          "in": 152,
-          "out": 152
+          "in": 153,
+          "out": 153
         },
         "web-products": {
           "drops": {},
@@ -373,13 +373,13 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 122,
-          "out": 122
+          "in": 130,
+          "out": 130
         },
         "tooling": {
           "drops": {},
-          "in": 152,
-          "out": 152
+          "in": 153,
+          "out": 153
         },
         "web-products": {
           "drops": {
@@ -398,15 +398,13 @@
           "drops": {
             "seen": 1
           },
-          "in": 122,
-          "out": 121
+          "in": 130,
+          "out": 129
         },
         "tooling": {
-          "drops": {
-            "seen": 1
-          },
-          "in": 152,
-          "out": 151
+          "drops": {},
+          "in": 153,
+          "out": 153
         },
         "web-products": {
           "drops": {},
@@ -421,13 +419,13 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 121,
-          "out": 121
+          "in": 129,
+          "out": 129
         },
         "tooling": {
           "drops": {},
-          "in": 151,
-          "out": 151
+          "in": 153,
+          "out": 153
         },
         "web-products": {
           "drops": {},
@@ -442,13 +440,13 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 121,
-          "out": 121
+          "in": 129,
+          "out": 129
         },
         "tooling": {
           "drops": {},
-          "in": 151,
-          "out": 151
+          "in": 153,
+          "out": 153
         },
         "web-products": {
           "drops": {},
