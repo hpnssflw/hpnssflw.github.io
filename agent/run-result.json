@@ -340,8 +340,8 @@
     "items": []
   },
   "run": {
-    "at": "2026-12-17T14:52:56.206234+00:00",
-    "id": "2026-12-17T1452Z",
+    "at": "2026-12-17T20:18:04.300876+00:00",
+    "id": "2026-12-17T2018Z",
     "mode": "real",
     "offline": false
   },
@@ -352,18 +352,18 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 126,
-          "out": 126
+          "in": 129,
+          "out": 129
         },
         "tooling": {
           "drops": {},
-          "in": 161,
-          "out": 161
+          "in": 158,
+          "out": 158
         },
         "web-products": {
           "drops": {},
-          "in": 182,
-          "out": 182
+          "in": 186,
+          "out": 186
         }
       },
       "stage": "collect"
@@ -373,20 +373,20 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 126,
-          "out": 126
+          "in": 129,
+          "out": 129
         },
         "tooling": {
           "drops": {},
-          "in": 161,
-          "out": 161
+          "in": 158,
+          "out": 158
         },
         "web-products": {
           "drops": {
             "outside_window": 128
           },
-          "in": 182,
-          "out": 54
+          "in": 186,
+          "out": 58
         }
       },
       "stage": "window"
@@ -398,18 +398,20 @@
           "drops": {
             "seen": 1
           },
-          "in": 126,
-          "out": 125
+          "in": 129,
+          "out": 128
         },
         "tooling": {
           "drops": {},
-          "in": 161,
-          "out": 161
+          "in": 158,
+          "out": 158
         },
         "web-products": {
-          "drops": {},
-          "in": 54,
-          "out": 54
+          "drops": {
+            "seen": 1
+          },
+          "in": 58,
+          "out": 57
         }
       },
       "stage": "dedupe"
@@ -419,18 +421,18 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 125,
-          "out": 125
+          "in": 128,
+          "out": 128
         },
         "tooling": {
           "drops": {},
-          "in": 161,
-          "out": 161
+          "in": 158,
+          "out": 158
         },
         "web-products": {
           "drops": {},
-          "in": 54,
-          "out": 54
+          "in": 57,
+          "out": 57
         }
       },
       "stage": "cache"
@@ -440,18 +442,18 @@
       "scopes": {
         "ai-engineering": {
           "drops": {},
-          "in": 125,
-          "out": 125
+          "in": 128,
+          "out": 128
         },
         "tooling": {
           "drops": {},
-          "in": 161,
-          "out": 161
+          "in": 158,
+          "out": 158
         },
         "web-products": {
           "drops": {},
-          "in": 54,
-          "out": 54
+          "in": 57,
+          "out": 57
         }
       },
       "stage": "enrich"
