@@ -48,10 +48,10 @@
       "new": 149
     },
     "web-products": {
-      "collected": 184,
-      "in_window": 56,
+      "collected": 185,
+      "in_window": 57,
       "kept": 0,
-      "new": 55
+      "new": 56
     }
   },
   "last_sent_at": "2026-10-14T05:57:17.734583+00:00",
@@ -61,113 +61,109 @@
       "reason": "seen",
       "title": "WebKit Features for Safari 27.3",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810888+00:00",
+      "ts": "2026-12-19T09:56:46.445049+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810790+00:00",
+      "ts": "2026-12-19T09:56:46.444928+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Launch global cards faster with Stripe\u2019s managed stablecoin card program",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810783+00:00",
+      "ts": "2026-12-19T09:56:46.444920+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Securing internet commerce with post-quantum cryptography (PQC)",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810777+00:00",
+      "ts": "2026-12-19T09:56:46.444912+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810770+00:00",
+      "ts": "2026-12-19T09:56:46.444903+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What it\u2019s like to walk across Massachusetts",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810764+00:00",
+      "ts": "2026-12-19T09:56:46.444895+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "In pursuit of democracy",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810758+00:00",
+      "ts": "2026-12-19T09:56:46.444887+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Common Threads",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810751+00:00",
+      "ts": "2026-12-19T09:56:46.444879+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Sizing Chaos",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810745+00:00",
+      "ts": "2026-12-19T09:56:46.444869+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Happy Map",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810739+00:00",
+      "ts": "2026-12-19T09:56:46.444861+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A Journey Through Infertility",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810732+00:00",
+      "ts": "2026-12-19T09:56:46.444853+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Comparisons as Predictable as the Sunrise",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810726+00:00",
+      "ts": "2026-12-19T09:56:46.444845+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Growing Up with K-Pop",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810720+00:00",
+      "ts": "2026-12-19T09:56:46.444837+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A Love Story",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810714+00:00",
+      "ts": "2026-12-19T09:56:46.444829+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A History of Menus is a Menu of History",
       "topic": "web-products",
-      "ts": "2026-12-19T03:58:45.810708+00:00",
+      "ts": "2026-12-19T09:56:46.444821+00:00",
       "verdict": "drop"
     }
   ],
   "run_history": [
-    {
-      "kept": 0,
-      "ts": "2026-12-06T22:38:13.752108+00:00"
-    },
     {
       "kept": 0,
       "ts": "2026-12-07T06:24:55.394995+00:00"
@@ -259,9 +255,13 @@
     {
       "kept": 0,
       "ts": "2026-12-19T03:58:14.847319+00:00"
+    },
+    {
+      "kept": 0,
+      "ts": "2026-12-19T09:56:17.588899+00:00"
     }
   ],
-  "streak": 460,
+  "streak": 461,
   "topics": [
     {
       "collected": 126,
@@ -276,11 +276,11 @@
       "slug": "tooling"
     },
     {
-      "collected": 184,
+      "collected": 185,
       "kept": 0,
       "name": "Web Products",
       "slug": "web-products"
     }
   ],
-  "updated_at": "2026-12-19T03:58:14.847319+00:00"
+  "updated_at": "2026-12-19T09:56:17.588899+00:00"
 }
