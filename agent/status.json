@@ -32,22 +32,22 @@
   ],
   "funnel": {
     "ai-engineering": {
-      "collected": 122,
-      "in_window": 122,
+      "collected": 133,
+      "in_window": 133,
       "kept": 0,
-      "new": 122
+      "new": 133
     },
     "tooling": {
-      "collected": 137,
-      "in_window": 137,
+      "collected": 140,
+      "in_window": 140,
       "kept": 0,
-      "new": 137
+      "new": 140
     },
     "web-products": {
-      "collected": 188,
-      "in_window": 58,
+      "collected": 190,
+      "in_window": 60,
       "kept": 0,
-      "new": 57
+      "new": 59
     }
   },
   "last_sent_at": "2026-10-14T05:57:17.734583+00:00",
@@ -57,113 +57,109 @@
       "reason": "seen",
       "title": "WebKit Features for Safari 27.3",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448868+00:00",
+      "ts": "2026-12-22T11:03:44.584796+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448760+00:00",
+      "ts": "2026-12-22T11:03:44.584667+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Launch global cards faster with Stripe\u2019s managed stablecoin card program",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448754+00:00",
+      "ts": "2026-12-22T11:03:44.584658+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Securing internet commerce with post-quantum cryptography (PQC)",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448748+00:00",
+      "ts": "2026-12-22T11:03:44.584640+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448742+00:00",
+      "ts": "2026-12-22T11:03:44.584632+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448736+00:00",
+      "ts": "2026-12-22T11:03:44.584623+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Launch and grow your business faster with Stripe in Claude Duet",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448730+00:00",
+      "ts": "2026-12-22T11:03:44.584613+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What it\u2019s like to walk across Massachusetts",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448722+00:00",
+      "ts": "2026-12-22T11:03:44.584605+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "In pursuit of democracy",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448716+00:00",
+      "ts": "2026-12-22T11:03:44.584597+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Common Threads",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448710+00:00",
+      "ts": "2026-12-22T11:03:44.584589+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Sizing Chaos",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448704+00:00",
+      "ts": "2026-12-22T11:03:44.584581+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Happy Map",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448698+00:00",
+      "ts": "2026-12-22T11:03:44.584573+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "A Journey Through Infertility",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448692+00:00",
+      "ts": "2026-12-22T11:03:44.584565+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Comparisons as Predictable as the Sunrise",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448686+00:00",
+      "ts": "2026-12-22T11:03:44.584557+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Growing Up with K-Pop",
       "topic": "web-products",
-      "ts": "2026-12-22T01:58:25.448681+00:00",
+      "ts": "2026-12-22T11:03:44.584549+00:00",
       "verdict": "drop"
     }
   ],
   "run_history": [
-    {
-      "kept": 0,
-      "ts": "2026-12-12T23:43:01.489223+00:00"
-    },
     {
       "kept": 0,
       "ts": "2026-12-13T11:49:54.667127+00:00"
@@ -255,28 +251,32 @@
     {
       "kept": 0,
       "ts": "2026-12-22T01:57:47.892485+00:00"
+    },
+    {
+      "kept": 0,
+      "ts": "2026-12-22T11:00:08.392838+00:00"
     }
   ],
-  "streak": 470,
+  "streak": 471,
   "topics": [
     {
-      "collected": 122,
+      "collected": 133,
       "kept": 0,
       "name": "AI Engineering",
       "slug": "ai-engineering"
     },
     {
-      "collected": 137,
+      "collected": 140,
       "kept": 0,
       "name": "Tooling",
       "slug": "tooling"
     },
     {
-      "collected": 188,
+      "collected": 190,
       "kept": 0,
       "name": "Web Products",
       "slug": "web-products"
     }
   ],
-  "updated_at": "2026-12-22T01:57:47.892485+00:00"
+  "updated_at": "2026-12-22T11:00:08.392838+00:00"
 }
