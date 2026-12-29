@@ -29,22 +29,22 @@
   ],
   "funnel": {
     "ai-engineering": {
-      "collected": 159,
-      "in_window": 159,
+      "collected": 178,
+      "in_window": 178,
       "kept": 0,
-      "new": 159
+      "new": 178
     },
     "tooling": {
-      "collected": 152,
-      "in_window": 152,
+      "collected": 151,
+      "in_window": 151,
       "kept": 0,
-      "new": 152
+      "new": 151
     },
     "web-products": {
-      "collected": 181,
-      "in_window": 45,
+      "collected": 182,
+      "in_window": 46,
       "kept": 0,
-      "new": 45
+      "new": 46
     }
   },
   "last_sent_at": "2026-10-14T05:57:17.734583+00:00",
@@ -54,113 +54,109 @@
       "reason": "outside_window",
       "title": "Custom software, specialized workflows, and other new growth paths from SaaS Platform Summit",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.224044+00:00",
+      "ts": "2026-12-29T22:04:19.601602+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Launch global cards faster with Stripe\u2019s managed stablecoin card program",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.224033+00:00",
+      "ts": "2026-12-29T22:04:19.601595+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Securing internet commerce with post-quantum cryptography (PQC)",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.224022+00:00",
+      "ts": "2026-12-29T22:04:19.601589+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What 3.13 quadrillion tokens processed on OpenRouter show about the AI economy in 2026",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.224011+00:00",
+      "ts": "2026-12-29T22:04:19.601583+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Inside the 100 fastest-growing AI companies on Stripe: Insights from our data",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223999+00:00",
+      "ts": "2026-12-29T22:04:19.601576+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Launch and grow your business faster with Stripe in Claude Duet",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223985+00:00",
+      "ts": "2026-12-29T22:04:19.601570+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Expanding Stripe Radar to protect AI companies from token abuse",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223974+00:00",
+      "ts": "2026-12-29T22:04:19.601563+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Giving Tuesday 2026 on Stripe, and four new ways nonprofits can build for 2027",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223963+00:00",
+      "ts": "2026-12-29T22:04:19.601556+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "The 10-year Stripe Atlas census: How AI is reshaping startups",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223952+00:00",
+      "ts": "2026-12-29T22:04:19.601550+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Store and protect payment credentials with Stripe Vault",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223941+00:00",
+      "ts": "2026-12-29T22:04:19.601543+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "What it\u2019s like to walk across Massachusetts",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223931+00:00",
+      "ts": "2026-12-29T22:04:19.601536+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "In pursuit of democracy",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223920+00:00",
+      "ts": "2026-12-29T22:04:19.601530+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Common Threads",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223910+00:00",
+      "ts": "2026-12-29T22:04:19.601524+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Sizing Chaos",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223899+00:00",
+      "ts": "2026-12-29T22:04:19.601517+00:00",
       "verdict": "drop"
     },
     {
       "reason": "outside_window",
       "title": "Happy Map",
       "topic": "web-products",
-      "ts": "2026-12-29T12:04:30.223889+00:00",
+      "ts": "2026-12-29T22:04:19.601511+00:00",
       "verdict": "drop"
     }
   ],
   "run_history": [
-    {
-      "kept": 0,
-      "ts": "2026-12-22T01:57:47.892485+00:00"
-    },
     {
       "kept": 0,
       "ts": "2026-12-22T11:00:08.392838+00:00"
@@ -252,28 +248,32 @@
     {
       "kept": 0,
       "ts": "2026-12-29T12:00:40.564915+00:00"
+    },
+    {
+      "kept": 0,
+      "ts": "2026-12-29T22:00:46.220071+00:00"
     }
   ],
-  "streak": 493,
+  "streak": 494,
   "topics": [
     {
-      "collected": 159,
+      "collected": 178,
       "kept": 0,
       "name": "AI Engineering",
       "slug": "ai-engineering"
     },
     {
-      "collected": 152,
+      "collected": 151,
       "kept": 0,
       "name": "Tooling",
       "slug": "tooling"
     },
     {
-      "collected": 181,
+      "collected": 182,
       "kept": 0,
       "name": "Web Products",
       "slug": "web-products"
     }
   ],
-  "updated_at": "2026-12-29T12:00:40.564915+00:00"
+  "updated_at": "2026-12-29T22:00:46.220071+00:00"
 }
